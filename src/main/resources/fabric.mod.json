@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "overpoweredmc",
+	"version": "${version}",
+	"name": "Overpowered MC",
+	"description": "Overpowered Items Weapons and more!",
+	"authors": [
+		"CodingSkywalker"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/overpoweredmc/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lee.opmc.op"
+		],
+        "client": [
+            "lee.opmc.opClient"
+        ],
+		"fabric-datagen": [
+			"lee.opmc.opDataGen"
+		]
+	},
+	"mixins": [
+		"overpoweredmc.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
